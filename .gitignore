@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Training outputs
+runs/
+
+# Datasets
+dataset/
+RDD_SPLIT/
+
+# Model weights
+*.pt
+*.pth
+
+# Cache files
+*.cache
+
+# Python cache
+__pycache__/
